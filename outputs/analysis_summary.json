@@ -1,0 +1,22 @@
+{
+  "source": "Kaggle E-Commerce Sales Dataset / P  L March 2021.csv",
+  "dataset_ref": "thedevastator/unlock-profits-with-e-commerce-sales-data",
+  "input_rows": 1330,
+  "unique_skus": 1299,
+  "skus_with_at_least_one_usable_price": 1299,
+  "offer_rows_after_unpivot": 10350,
+  "marketplaces": [
+    "Ajio",
+    "Amazon",
+    "Amazon FBA",
+    "Flipkart",
+    "Limeroad",
+    "Myntra",
+    "Paytm",
+    "Snapdeal"
+  ],
+  "skus_with_marketplace_price_differences": 266,
+  "average_spread_for_different_skus_inr": 188.12,
+  "currency": "INR",
+  "note": "Historical Kaggle values, not current retail quotes."
+}
